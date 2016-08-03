@@ -1,5 +1,3 @@
-# Slick syntax
-
 By default tasks will use the default json patch syntax with is a bit verbose. Xml and Json patch tasks support an enhanced minimal syntax :
 
 the general form is : 
