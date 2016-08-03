@@ -1,6 +1,6 @@
 ![Icon](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/blob/master/Extension/extension-icon.png)
 
-# Microsoft Azure Build and Release Tasks
+# File Patch Build and Release Tasks
 
 Visual Studio Team Services Build and Release Management extensions that help you to patch your files.
 
