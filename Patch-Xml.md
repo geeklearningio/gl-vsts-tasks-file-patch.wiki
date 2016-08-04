@@ -1,1 +1,0 @@
-With this task you can patch Xml files
