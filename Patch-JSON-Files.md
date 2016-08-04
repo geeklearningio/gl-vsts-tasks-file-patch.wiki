@@ -15,7 +15,7 @@ You will find the task in the "Utility" category.
 ### General
 
 * **Syntax type** - The syntax used for the patch content. See documentation for more information.
-* **Patch working directory** - Patch target file. Example: $(agent.builddirectory)/target.json
-* **Target files** - Patch target file. Example: $(agent.builddirectory)/target.json
+* **Patch working directory** - Working directory. Example: $(Build.SourcesDirectory)
+* **Target files** - Patch target file. Example: appsettings*.json
 * **Patch Content** - Patch content.
 * **Output patched file in logs** - Output patched file in logs
