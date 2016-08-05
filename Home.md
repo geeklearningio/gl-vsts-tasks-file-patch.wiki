@@ -2,7 +2,7 @@
 
 # File Patch Build and Release Tasks
 
-Visual Studio Team Services Build and Release Management extensions that help you update files using JSON patch and similar syntax.
+Visual Studio Team Services Build and Release Management extensions that help you *update files* using *[JSON patch](http://jsonpatch.com/)* and similar *syntax*.
 
 ## Install the extension to your account
 
@@ -16,7 +16,7 @@ By definition, this prerelease extension could introduce breaking changes, or co
 ## How-to's
 
 * [Report an issue](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/How-to-Report-an-issue)
-* [Use Slick Syntax](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/How-to-use-Slick-Syntax)
+* [Use Slick Syntax](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/How-to-use-Slick-Syntax) (We recommend this using this syntax)
 
 ## Tasks included
 
