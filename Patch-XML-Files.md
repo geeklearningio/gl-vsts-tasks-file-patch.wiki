@@ -17,6 +17,6 @@ You will find the task in the "Utility" category.
 * **Syntax type** - The syntax used for the patch content. See documentation for more information.
 * **Patch working directory** - Working directory. Example: $(Build.SourcesDirectory)
 * **Target files** - Patch target files. Example: config*.xml
-* **Xml Namespaces (As a Json map)** - Xml namespaces as a json map.
+* **Xml Namespaces (As a Json map)** - Xml namespaces. If standard Syntax it must be a json map. Otherwise it must be `tag => namespaceUri`
 * **Patch Content** - Patch content.
 * **Output patched file in logs** - Output patched file in logs
