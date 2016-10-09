@@ -6,3 +6,4 @@
  * [Patch JSON Files](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/Patch-JSON-Files)
  * [Patch XML Files](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/Patch-XML-Files)
  * [Patch YAML Files](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/Patch-YAML-Files)
+ * [Patch PLIST Files (PREVIEW)](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/Patch-PLIST-Files)
