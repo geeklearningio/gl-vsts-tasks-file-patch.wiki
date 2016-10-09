@@ -16,6 +16,6 @@ You will find the task in the "Utility" category.
 
 * **Syntax type** - The syntax used for the patch content. See documentation for more information.
 * **Patch working directory** - Working directory. Example: $(Build.SourcesDirectory)
-* **Target files** - Patch target file. Example: appsettings*.json
+* **Target files** - Patch target file. Example: appsettings*.yaml
 * **Patch Content** - Patch content.
 * **Output patched file in logs** - Output patched file in logs
