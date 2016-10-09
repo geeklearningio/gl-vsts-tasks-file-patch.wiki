@@ -1,6 +1,6 @@
 ![Icon](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/blob/master/Tasks/PlistPatch/icon.png)
 
-With this task, you can patch PLIST files using JSON patch syntax.
+With this task, you can patch PLIST files using JSON patch syntax. This task is based on [plist node package](https://www.npmjs.com/package/plist). Depending on the complexity of the PLIST file it might be easier to work with XML Patch task.
 
 ## Add the task to your Build or Release Definition
 
