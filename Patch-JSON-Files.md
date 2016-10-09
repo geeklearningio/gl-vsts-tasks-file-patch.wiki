@@ -19,3 +19,4 @@ You will find the task in the "Utility" category.
 * **Target files** - Patch target file. Example: appsettings*.json
 * **Patch Content** - Patch content.
 * **Output patched file in logs** - Output patched file in logs
+* **Use JSON5** - Enable [JSON5](http://json5.org/) parser. JSON5 is a relaxed and relaxing extension to JSON.
