@@ -20,3 +20,4 @@ You will find the task in the "Utility" category.
 * **Patch Content** - Patch content.
 * **Output patched file in logs** - Output patched file in logs
 * **Use JSON5** - Enable [JSON5](http://json5.org/) parser. JSON5 is a relaxed and relaxing extension to JSON.
+* **Produce JSON5** - If checked, the task will produce JSON5 content (incompatible with most JSON parser).
