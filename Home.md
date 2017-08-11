@@ -17,6 +17,7 @@ By definition, this prerelease extension could introduce breaking changes, or co
 
 * [Report an issue](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/How-to-Report-an-issue)
 * [Use Slick Syntax](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/How-to-use-Slick-Syntax) (We recommend this using this syntax)
+* [Debug my patch](https://github.com/geeklearningio/gl-vsts-tasks-file-patch/wiki/Debug-My-Patch)
 
 ## Tasks included
 
